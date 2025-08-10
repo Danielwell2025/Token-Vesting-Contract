@@ -173,7 +173,6 @@
         err-vesting-not-found
     ))
 )
-
 ;; Revoke a vesting schedule (only if revocable and by owner)
 (define-public (revoke-vesting-schedule (schedule-id uint))
     (match (map-get? vesting-schedules { schedule-id: schedule-id })
