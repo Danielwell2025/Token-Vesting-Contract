@@ -71,7 +71,6 @@
         u0
     )
 )
-
 ;; Get available amount to claim
 (define-private (get-available-to-claim (schedule-id uint) (current-time uint))
     (match (map-get? vesting-schedules { schedule-id: schedule-id })
