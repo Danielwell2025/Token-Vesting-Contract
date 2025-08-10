@@ -88,7 +88,6 @@
 )
 
 ;; Public Functions
-
 ;; Create a new vesting schedule
 ;; Note: All time values should be Unix timestamps in seconds
 (define-public (create-vesting-schedule
