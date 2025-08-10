@@ -236,7 +236,6 @@
         false
     )
 )
-
 ;; Get claim history for a specific schedule and time
 (define-read-only (get-claim-history (schedule-id uint) (claim-time uint))
     (map-get? claim-history { schedule-id: schedule-id, claim-time: claim-time })
