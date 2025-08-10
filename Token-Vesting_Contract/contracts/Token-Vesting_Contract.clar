@@ -296,7 +296,6 @@
         u0
     )
 )
-
 ;; Get summary of vesting schedule status
 (define-read-only (get-vesting-summary (schedule-id uint) (current-time uint))
     (match (map-get? vesting-schedules { schedule-id: schedule-id })
