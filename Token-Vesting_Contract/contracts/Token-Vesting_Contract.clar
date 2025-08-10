@@ -274,7 +274,6 @@
         u0
     )
 )
-
 ;; Calculate vesting progress as percentage (0-10000 representing 0-100.00%)
 (define-read-only (get-vesting-progress (schedule-id uint) (current-time uint))
     (match (map-get? vesting-schedules { schedule-id: schedule-id })
