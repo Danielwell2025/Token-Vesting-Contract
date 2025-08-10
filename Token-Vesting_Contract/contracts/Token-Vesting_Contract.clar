@@ -193,7 +193,6 @@
         err-vesting-not-found
     )
 )
-
 ;; Update contract owner (only current owner can do this)
 (define-public (update-owner (new-owner principal))
     (begin
