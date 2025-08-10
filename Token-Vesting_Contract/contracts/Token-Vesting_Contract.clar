@@ -204,7 +204,6 @@
 )
 
 ;; Read-only Functions
-
 ;; Get vesting schedule details
 (define-read-only (get-vesting-schedule (schedule-id uint))
     (map-get? vesting-schedules { schedule-id: schedule-id })
