@@ -138,7 +138,6 @@
     (ok schedule-id)
     )
 )
-
 ;; Claim vested tokens - requires current timestamp to be provided
 (define-public (claim-vested-tokens (schedule-id uint) (current-time uint))
     (let (
